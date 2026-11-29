@@ -1,9 +1,41 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-11-28T21:44:54.009Z",
-  "current": "loc-20261126-2238-bogor",
+  "generated_at": "2026-11-29T13:25:44.290Z",
+  "current": "loc-20261129-1502-denpasar",
   "locations": [
+    {
+      "id": "loc-20261129-1502-denpasar",
+      "place": "Denpasar",
+      "city": "Denpasar",
+      "region": "Bali",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -8.6705,
+      "lng": 115.2126,
+      "event_type": "kenegaraan",
+      "event_label_id": "Kegiatan Kenegaraan",
+      "reported_at": "2026-11-29T08:02:41.000Z",
+      "confidence": 57,
+      "outlet_scores": {
+        "CNN Indonesia": 1.24,
+        "Liputan6": 0.93
+      },
+      "sources": [
+        {
+          "outlet": "CNN Indonesia",
+          "title": "12 Warga Papua Tertahan di Bali Akhirnya Diizinkan Terbang ke Vanuatu",
+          "url": "https://www.cnnindonesia.com/nasional/20261129144415-20-1432912/12-warga-papua-tertahan-di-bali-akhirnya-diizinkan-terbang-ke-vanuatu",
+          "published_at": "2026-11-29T08:02:41.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Sempat Tertahan di Imigrasi Bali, 12 Warga Papua Akhirnya Diizinkan ke Vanuatu",
+          "url": "https://www.liputan6.com/news/read/8344739/sempat-tertahan-di-imigrasi-bali-12-warga-papua-akhirnya-diizinkan-ke-vanuatu",
+          "published_at": "2026-11-29T08:00:58.000Z"
+        }
+      ]
+    },
     {
       "id": "loc-20261126-2238-bogor",
       "place": "Bogor",
