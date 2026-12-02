@@ -1,9 +1,129 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-01T06:53:41.098Z",
-  "current": "loc-20261129-1502-denpasar",
+  "generated_at": "2026-12-02T05:48:02.817Z",
+  "current": "loc-20261202-1221-nusa-tenggara-barat",
   "locations": [
+    {
+      "id": "loc-20261202-1221-nusa-tenggara-barat",
+      "place": "Nusa Tenggara Barat",
+      "city": "Mataram",
+      "region": "Nusa Tenggara Barat",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -8.6529,
+      "lng": 117.3616,
+      "event_type": "peresmian",
+      "event_label_id": "Peresmian",
+      "reported_at": "2026-12-02T05:21:07.000Z",
+      "confidence": 96,
+      "outlet_scores": {
+        "CNN Indonesia": 2.24,
+        "Detik": 2.24,
+        "Antara News": 1.68,
+        "Liputan6": 2.24
+      },
+      "sources": [
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Momen Prabowo Panen Raya Bawang Putih di NTB",
+          "url": "https://www.cnnindonesia.com/nasional/20261202114419-24-1434028/momen-prabowo-panen-raya-bawang-putih-di-ntb",
+          "published_at": "2026-12-02T05:21:07.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Panen Raya Bawang, Prabowo Sindir Kekayaan Hanya Berkumpul di Atas",
+          "url": "https://www.cnnindonesia.com/nasional/20261202114059-32-1434026/panen-raya-bawang-prabowo-sindir-kekayaan-hanya-berkumpul-di-atas",
+          "published_at": "2026-12-02T04:54:21.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Komitmen Kapolri Dukung Swasembada Pangan, Ungkap Pesan Presiden Prabowo",
+          "url": "https://news.detik.com/berita/d-8779488/komitmen-kapolri-dukung-swasembada-pangan-ungkap-pesan-presiden-prabowo",
+          "published_at": "2026-12-02T04:49:18.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Resmikan Panen Raya 1.935 Ton Bawang Putih di NTB, Hasil 4 Polda",
+          "url": "https://news.detik.com/berita/d-8779460/prabowo-resmikan-panen-raya-1-935-ton-bawang-putih-di-ntb-hasil-4-polda",
+          "published_at": "2026-12-02T04:39:02.000Z"
+        },
+        {
+          "outlet": "Antara News",
+          "title": "Prabowo pimpin panen raya 1.935 ton bawang putih di NTB",
+          "url": "https://www.antaranews.com/berita/5892735/prabowo-pimpin-panen-raya-1935-ton-bawang-putih-di-ntb",
+          "published_at": "2026-12-02T04:30:54.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Prabowo Sebut Petani Ingin Amran Jadi Wapres",
+          "url": "https://www.liputan6.com/news/read/8346628/prabowo-sebut-petani-ingin-amran-jadi-wapres",
+          "published_at": "2026-12-02T04:29:58.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Dipimpin Prabowo, Kapolri Panen Raya 1.935,45 Ton Bawang Putih di Lombok NTB",
+          "url": "https://news.detik.com/berita/d-8779429/dipimpin-prabowo-kapolri-panen-raya-1-935-45-ton-bawang-putih-di-lombok-ntb",
+          "published_at": "2026-12-02T04:28:07.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo Bertolak ke NTB, Hadiri Panen Raya Bawang Putih",
+          "url": "https://www.cnnindonesia.com/nasional/20261202095529-20-1433991/prabowo-bertolak-ke-ntb-hadiri-panen-raya-bawang-putih",
+          "published_at": "2026-12-02T02:58:12.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-20261201-2100-istana-merdeka",
+      "place": "Istana Merdeka",
+      "city": "Jakarta Pusat",
+      "region": "DKI Jakarta",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -6.1701,
+      "lng": 106.8219,
+      "event_type": "bilateral",
+      "event_label_id": "Pertemuan Bilateral",
+      "reported_at": "2026-12-01T14:00:07.000Z",
+      "confidence": 41,
+      "outlet_scores": {
+        "Setkab": 0.42,
+        "CNN Indonesia": 0.952
+      },
+      "sources": [
+        {
+          "outlet": "Setkab",
+          "title": "Presiden Prabowo Buka Muktamar VIII ICMI, Tegaskan Peran Cendekiawan dalam Pembangunan Bangsa",
+          "url": "https://setkab.go.id/presiden-prabowo-buka-muktamar-viii-icmi-tegaskan-peran-cendekiawan-dalam-pembangunan-bangsa-2/",
+          "published_at": "2026-12-01T14:00:07.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Perintah Prabowo, 12 Lokasi Jakarta Disulap Ungu Sambut Konser BTS",
+          "url": "https://www.cnnindonesia.com/nasional/20261201193415-20-1433837/perintah-prabowo-12-lokasi-jakarta-disulap-ungu-sambut-konser-bts",
+          "published_at": "2026-12-01T13:30:36.000Z"
+        },
+        {
+          "outlet": "Setkab",
+          "title": "Presiden Prabowo Buka Muktamar VIII ICMI, Tegaskan Peran Cendekiawan dalam Pembangunan Bangsa",
+          "url": "https://setkab.go.id/presiden-prabowo-buka-muktamar-viii-icmi-tegaskan-peran-cendekiawan-dalam-pembangunan-bangsa/",
+          "published_at": "2026-12-01T12:07:11.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Presiden Prabowo Resmi Buka Muktamar ke-8 ICMI",
+          "url": "https://www.cnnindonesia.com/nasional/20261201164249-32-1433753/presiden-prabowo-resmi-buka-muktamar-ke-8-icmi",
+          "published_at": "2026-12-01T09:51:46.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Presiden Prabowo Buka Muktamar ke-8 ICMI di Istana Sore Ini",
+          "url": "https://www.cnnindonesia.com/nasional/20261201152402-20-1433704/presiden-prabowo-buka-muktamar-ke-8-icmi-di-istana-sore-ini",
+          "published_at": "2026-12-01T08:35:32.000Z"
+        }
+      ]
+    },
     {
       "id": "loc-20261129-1502-denpasar",
       "place": "Denpasar",
