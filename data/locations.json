@@ -1,9 +1,79 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-02T05:48:02.817Z",
-  "current": "loc-20261202-1221-nusa-tenggara-barat",
+  "generated_at": "2026-12-03T07:25:06.739Z",
+  "current": "loc-20261203-0049-kendari",
   "locations": [
+    {
+      "id": "loc-20261203-0049-kendari",
+      "place": "Kendari",
+      "city": "Kendari",
+      "region": "Sulawesi Tenggara",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -3.9985,
+      "lng": 122.513,
+      "event_type": "kenegaraan",
+      "event_label_id": "Kegiatan Kenegaraan",
+      "reported_at": "2026-12-02T17:49:43.000Z",
+      "confidence": 58,
+      "outlet_scores": {
+        "Liputan6": 1.24,
+        "Setkab": 1.023
+      },
+      "sources": [
+        {
+          "outlet": "Liputan6",
+          "title": "Prabowo Beri Perhatian Serius pada Kericuhan Papua dan Kendari",
+          "url": "https://www.liputan6.com/news/read/8347240/prabowo-beri-perhatian-serius-pada-kericuhan-papua-dan-kendari",
+          "published_at": "2026-12-02T17:49:43.000Z"
+        },
+        {
+          "outlet": "Setkab",
+          "title": "Presiden Prabowo Instruksikan Penanganan Situasi Keamanan terkait Papua secara Tegas dan Terukur, Utamakan Keselamatan Masyarakat",
+          "url": "https://setkab.go.id/presiden-prabowo-instruksikan-penanganan-situasi-keamanan-terkait-papua-secara-tegas-dan-terukur-utamakan-keselamatan-masyarakat/",
+          "published_at": "2026-12-02T14:33:15.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Ricuh di Kendari, Prabowo Minta Pelaku Kekerasan Ditindak Tegas",
+          "url": "https://www.liputan6.com/news/read/8347169/ricuh-di-kendari-prabowo-minta-pelaku-kekerasan-ditindak-tegas",
+          "published_at": "2026-12-02T14:31:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-20261202-2149-monumen-nasional",
+      "place": "Monumen Nasional",
+      "city": "Jakarta Pusat",
+      "region": "DKI Jakarta",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -6.1754,
+      "lng": 106.8272,
+      "event_type": "kenegaraan",
+      "event_label_id": "Kegiatan Kenegaraan",
+      "reported_at": "2026-12-02T14:49:12.000Z",
+      "confidence": 52,
+      "outlet_scores": {
+        "CNN Indonesia": 1.496,
+        "Setkab": 0.42
+      },
+      "sources": [
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Reuni 212 Dukung Prabowo Sikat Pengkhianat-Usut Tuntas Kasus Makar",
+          "url": "https://www.cnnindonesia.com/nasional/20261202211258-20-1434352/reuni-212-dukung-prabowo-sikat-pengkhianat-usut-tuntas-kasus-makar",
+          "published_at": "2026-12-02T14:49:12.000Z"
+        },
+        {
+          "outlet": "Setkab",
+          "title": "Presiden Prabowo Buka Muktamar VIII ICMI, Tegaskan Peran Cendekiawan dalam Pembangunan Bangsa",
+          "url": "https://setkab.go.id/presiden-prabowo-buka-muktamar-viii-icmi-tegaskan-peran-cendekiawan-dalam-pembangunan-bangsa/",
+          "published_at": "2026-12-01T12:07:11.000Z"
+        }
+      ]
+    },
     {
       "id": "loc-20261202-1221-nusa-tenggara-barat",
       "place": "Nusa Tenggara Barat",
