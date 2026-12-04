@@ -1,9 +1,41 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-03T07:25:06.739Z",
-  "current": "loc-20261203-0049-kendari",
+  "generated_at": "2026-12-04T06:50:19.260Z",
+  "current": "loc-20261204-1304-lima",
   "locations": [
+    {
+      "id": "loc-20261204-1304-lima",
+      "place": "Lima",
+      "city": "Lima",
+      "region": "",
+      "country": "Peru",
+      "country_code": "PE",
+      "lat": -12.0464,
+      "lng": -77.0428,
+      "event_type": "kenegaraan",
+      "event_label_id": "Kegiatan Kenegaraan",
+      "reported_at": "2026-12-04T06:04:38.000Z",
+      "confidence": 21,
+      "outlet_scores": {
+        "CNN Indonesia": 0.31,
+        "Liputan6": 0.31
+      },
+      "sources": [
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Bareskrim Sita 5 Mobil Pengintai dan 9 Motor Terkait Kasus Makar",
+          "url": "https://www.cnnindonesia.com/nasional/20261204125619-12-1434941/bareskrim-sita-5-mobil-pengintai-dan-9-motor-terkait-kasus-makar",
+          "published_at": "2026-12-04T06:04:38.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Infografis: 5 Kota Cerdas Gagasan Prabowo",
+          "url": "https://www.liputan6.com/news/read/8348004/infografis-5-kota-cerdas-gagasan-prabowo",
+          "published_at": "2026-12-03T14:19:59.000Z"
+        }
+      ]
+    },
     {
       "id": "loc-20261203-0049-kendari",
       "place": "Kendari",
@@ -15,13 +47,19 @@
       "lng": 122.513,
       "event_type": "kenegaraan",
       "event_label_id": "Kegiatan Kenegaraan",
-      "reported_at": "2026-12-02T17:49:43.000Z",
+      "reported_at": "2026-12-03T10:35:00.000Z",
       "confidence": 58,
       "outlet_scores": {
         "Liputan6": 1.24,
         "Setkab": 1.023
       },
       "sources": [
+        {
+          "outlet": "Liputan6",
+          "title": "Prabowo Instruksikan Langkah Cepat Pulihkan Situasi Kendari dan Papua",
+          "url": "https://www.liputan6.com/news/read/8347882/prabowo-instruksikan-langkah-cepat-pulihkan-situasi-kendari-dan-papua",
+          "published_at": "2026-12-03T10:35:00.000Z"
+        },
         {
           "outlet": "Liputan6",
           "title": "Prabowo Beri Perhatian Serius pada Kericuhan Papua dan Kendari",
