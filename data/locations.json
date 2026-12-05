@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-04T17:01:11.007Z",
+  "generated_at": "2026-12-05T00:59:18.560Z",
   "current": "loc-20261204-1304-lima",
   "locations": [
     {
@@ -15,13 +15,20 @@
       "lng": -77.0428,
       "event_type": "kenegaraan",
       "event_label_id": "Kegiatan Kenegaraan",
-      "reported_at": "2026-12-04T06:04:38.000Z",
-      "confidence": 21,
+      "reported_at": "2026-12-05T00:11:16.000Z",
+      "confidence": 54,
       "outlet_scores": {
         "CNN Indonesia": 0.31,
-        "Liputan6": 0.31
+        "Liputan6": 0.31,
+        "Antara News": 1.395
       },
       "sources": [
+        {
+          "outlet": "Antara News",
+          "title": "Lima Proyek Strategis Pelindo Tarik Perhatian Investor Global di New Asia Forum 2026",
+          "url": "https://www.antaranews.com/berita/5900247/lima-proyek-strategis-pelindo-tarik-perhatian-investor-global-di-new-asia-forum-2026",
+          "published_at": "2026-12-05T00:11:16.000Z"
+        },
         {
           "outlet": "CNN Indonesia",
           "title": "Bareskrim Sita 5 Mobil Pengintai dan 9 Motor Terkait Kasus Makar",
