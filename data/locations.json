@@ -1,9 +1,47 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-06T03:15:38.887Z",
-  "current": "loc-20261204-1304-lima",
+  "generated_at": "2026-12-06T13:31:16.433Z",
+  "current": "loc-20261206-1648-bandung",
   "locations": [
+    {
+      "id": "loc-20261206-1648-bandung",
+      "place": "Bandung",
+      "city": "Bandung",
+      "region": "Jawa Barat",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -6.9175,
+      "lng": 107.6191,
+      "event_type": "peresmian",
+      "event_label_id": "Peresmian",
+      "reported_at": "2026-12-06T09:48:06.000Z",
+      "confidence": 76,
+      "outlet_scores": {
+        "Liputan6": 1.24,
+        "Detik": 2.48
+      },
+      "sources": [
+        {
+          "outlet": "Liputan6",
+          "title": "Prabowo Resmikan Gedung Baru UKRI, Kapasitas Kampus 10 Ribu Mahasiswa",
+          "url": "https://www.liputan6.com/news/read/8349402/prabowo-resmikan-gedung-baru-ukri-kapasitas-kampus-10-ribu-mahasiswa",
+          "published_at": "2026-12-06T09:48:06.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Prabowo Hadiri Wisuda Ratusan Sarjana UKRI di Bandung",
+          "url": "https://www.liputan6.com/news/read/8349304/prabowo-hadiri-wisuda-ratusan-sarjana-ukri-di-bandung",
+          "published_at": "2026-12-06T06:05:39.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Didampingi Dasco, Prabowo Resmikan Kampus UKRI di Bandung",
+          "url": "https://news.detik.com/berita/d-8785527/didampingi-dasco-prabowo-resmikan-kampus-ukri-di-bandung",
+          "published_at": "2026-12-06T05:27:47.000Z"
+        }
+      ]
+    },
     {
       "id": "loc-20261204-1304-lima",
       "place": "Lima",
