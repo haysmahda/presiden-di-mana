@@ -1,9 +1,78 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-06T21:53:24.166Z",
-  "current": "loc-20261206-1648-bandung",
+  "generated_at": "2026-12-07T15:24:51.820Z",
+  "current": "loc-20261207-2057-palembang",
   "locations": [
+    {
+      "id": "loc-20261207-2057-palembang",
+      "place": "Palembang",
+      "city": "Palembang",
+      "region": "Sumatera Selatan",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -2.9761,
+      "lng": 104.7754,
+      "event_type": "peresmian",
+      "event_label_id": "Peresmian",
+      "reported_at": "2026-12-07T13:57:36.000Z",
+      "confidence": 88,
+      "outlet_scores": {
+        "Liputan6": 2.48,
+        "Detik": 1.86,
+        "CNN Indonesia": 1.24
+      },
+      "sources": [
+        {
+          "outlet": "Liputan6",
+          "title": "Momen Mobil Prabowo Dicegat Puluhan Siswa SMA di Palembang",
+          "url": "https://www.liputan6.com/news/read/8350159/momen-mobil-prabowo-dicegat-puluhan-siswa-sma-di-palembang",
+          "published_at": "2026-12-07T13:57:36.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Targetkan Masalah Sampah Selesai dalam 3 Tahun",
+          "url": "https://news.detik.com/berita/d-8787553/prabowo-targetkan-masalah-sampah-selesai-dalam-3-tahun",
+          "published_at": "2026-12-07T11:59:09.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo Janji Beri Alat Pengolahan Sampah ke Tiap Desa",
+          "url": "https://www.cnnindonesia.com/nasional/20261207164920-20-1435951/prabowo-janji-beri-alat-pengolahan-sampah-ke-tiap-desa",
+          "published_at": "2026-12-07T10:00:40.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Momen Sugiono Dampingi Prabowo saat Kunjungan ke Palembang",
+          "url": "https://www.liputan6.com/news/read/8349991/momen-sugiono-dampingi-prabowo-saat-kunjungan-ke-palembang",
+          "published_at": "2026-12-07T09:35:00.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Sugiono Dampingi Prabowo Resmikan Rumah Sakit dan PSEL di Palembang",
+          "url": "https://www.cnnindonesia.com/nasional/20261207160645-20-1435928/sugiono-dampingi-prabowo-resmikan-rumah-sakit-dan-psel-di-palembang",
+          "published_at": "2026-12-07T09:17:19.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Resmikan PSEL Palembang, Bisa Olah 1.000 Ton Sampah Jadi Listrik 21 MW",
+          "url": "https://news.detik.com/berita/d-8787186/prabowo-resmikan-psel-palembang-bisa-olah-1-000-ton-sampah-jadi-listrik-21-mw",
+          "published_at": "2026-12-07T08:52:49.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Momen Menko Sugiono Dampingi Prabowo Resmikan Gedung Baru RS di Palembang",
+          "url": "https://news.detik.com/berita/d-8787166/momen-menko-sugiono-dampingi-prabowo-resmikan-gedung-baru-rs-di-palembang",
+          "published_at": "2026-12-07T08:47:10.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Sebut Pusat Kanker RSMH Palembang Akan Punya Fasilitas Terapi Nuklir",
+          "url": "https://news.detik.com/berita/d-8787135/prabowo-sebut-pusat-kanker-rsmh-palembang-akan-punya-fasilitas-terapi-nuklir",
+          "published_at": "2026-12-07T08:34:01.000Z"
+        }
+      ]
+    },
     {
       "id": "loc-20261206-1648-bandung",
       "place": "Bandung",
