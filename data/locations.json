@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-07T15:24:51.820Z",
+  "generated_at": "2026-12-08T05:03:12.252Z",
   "current": "loc-20261207-2057-palembang",
   "locations": [
     {
@@ -15,7 +15,7 @@
       "lng": 104.7754,
       "event_type": "peresmian",
       "event_label_id": "Peresmian",
-      "reported_at": "2026-12-07T13:57:36.000Z",
+      "reported_at": "2026-12-07T23:15:25.000Z",
       "confidence": 88,
       "outlet_scores": {
         "Liputan6": 2.48,
@@ -23,6 +23,12 @@
         "CNN Indonesia": 1.24
       },
       "sources": [
+        {
+          "outlet": "Detik",
+          "title": "Waka Bakom: PSEL Palembang Bukti Nyata Presiden Atasi Masalah Sampah",
+          "url": "https://news.detik.com/berita/d-8787897/waka-bakom-psel-palembang-bukti-nyata-presiden-atasi-masalah-sampah",
+          "published_at": "2026-12-07T23:15:25.000Z"
+        },
         {
           "outlet": "Liputan6",
           "title": "Momen Mobil Prabowo Dicegat Puluhan Siswa SMA di Palembang",
@@ -64,12 +70,6 @@
           "title": "Momen Menko Sugiono Dampingi Prabowo Resmikan Gedung Baru RS di Palembang",
           "url": "https://news.detik.com/berita/d-8787166/momen-menko-sugiono-dampingi-prabowo-resmikan-gedung-baru-rs-di-palembang",
           "published_at": "2026-12-07T08:47:10.000Z"
-        },
-        {
-          "outlet": "Detik",
-          "title": "Prabowo Sebut Pusat Kanker RSMH Palembang Akan Punya Fasilitas Terapi Nuklir",
-          "url": "https://news.detik.com/berita/d-8787135/prabowo-sebut-pusat-kanker-rsmh-palembang-akan-punya-fasilitas-terapi-nuklir",
-          "published_at": "2026-12-07T08:34:01.000Z"
         }
       ]
     },
