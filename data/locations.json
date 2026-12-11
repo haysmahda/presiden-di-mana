@@ -1,9 +1,118 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-11T05:53:31.798Z",
-  "current": "loc-20261211-1247-istana-merdeka",
+  "generated_at": "2026-12-11T23:33:27.835Z",
+  "current": "loc-20261212-0134-pangkalan-tni-au-halim-p",
   "locations": [
+    {
+      "id": "loc-20261212-0134-pangkalan-tni-au-halim-p",
+      "place": "Pangkalan TNI AU Halim Perdanakusuma",
+      "city": "Jakarta Timur",
+      "region": "DKI Jakarta",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -6.2666,
+      "lng": 106.891,
+      "event_type": "rapat",
+      "event_label_id": "Rapat Kabinet",
+      "reported_at": "2026-12-11T18:34:30.000Z",
+      "confidence": 87,
+      "outlet_scores": {
+        "Detik": 1.496,
+        "Liputan6": 1.496,
+        "Antara News": 1.848,
+        "Setkab": 0.42
+      },
+      "sources": [
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Bertolak ke Miami AS, Amran Ikut Lepas di Halim",
+          "url": "https://news.detik.com/berita/d-8794527/prabowo-bertolak-ke-miami-as-amran-ikut-lepas-di-halim",
+          "published_at": "2026-12-11T18:34:30.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Prabowo Bertolak ke Miami Hadiri KTT G20",
+          "url": "https://www.liputan6.com/news/read/8352953/prabowo-bertolak-ke-miami-hadiri-ktt-g20",
+          "published_at": "2026-12-11T18:14:48.000Z"
+        },
+        {
+          "outlet": "Antara News",
+          "title": "Presiden Prabowo Beri Peringatan Kepala Desa: Jangan Kau Tipu Rakyatmu",
+          "url": "https://www.antaranews.com/berita/5916379/presiden-prabowo-beri-peringatan-kepala-desa-jangan-kau-tipu-rakyatmu",
+          "published_at": "2026-12-11T16:28:01.000Z"
+        },
+        {
+          "outlet": "Antara News",
+          "title": "Prabowo tegur pejabat soal dana desa, ingatkan pemenuhan infrastruktur",
+          "url": "https://www.antaranews.com/video/5916363/prabowo-tegur-pejabat-soal-dana-desa-ingatkan-pemenuhan-infrastruktur",
+          "published_at": "2026-12-11T16:25:37.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Pramono Yakin Prabowo-Amran Bisa Bawa Indonesia Lebih Baik",
+          "url": "https://news.detik.com/berita/d-8794104/pramono-yakin-prabowo-amran-bisa-bawa-indonesia-lebih-baik",
+          "published_at": "2026-12-11T11:19:40.000Z"
+        },
+        {
+          "outlet": "Setkab",
+          "title": "Presiden Prabowo Luncurkan Perlinsos Digital, Perkuat Penyaluran Bansos Tepat Sasaran",
+          "url": "https://setkab.go.id/presiden-prabowo-luncurkan-perlinsos-digital-perkuat-penyaluran-bansos-tepat-sasaran/",
+          "published_at": "2026-12-10T13:00:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-20261211-1720-kompleks-parlemen-senaya",
+      "place": "Kompleks Parlemen Senayan",
+      "city": "Jakarta Pusat",
+      "region": "DKI Jakarta",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -6.2101,
+      "lng": 106.8003,
+      "event_type": "pelantikan",
+      "event_label_id": "Pelantikan",
+      "reported_at": "2026-12-11T10:20:41.000Z",
+      "confidence": 82,
+      "outlet_scores": {
+        "Detik": 1.496,
+        "Liputan6": 1.496,
+        "CNN Indonesia": 1.496
+      },
+      "sources": [
+        {
+          "outlet": "Detik",
+          "title": "Momen Sugiono Peluk Istri Usai Pelantikan Wapres Amran, Disaksikan Prabowo",
+          "url": "https://news.detik.com/berita/d-8793961/momen-sugiono-peluk-istri-usai-pelantikan-wapres-amran-disaksikan-prabowo",
+          "published_at": "2026-12-11T10:20:41.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Prabowo Berfoto Bersama Wapres Terpilih Andi Amran Sulaiman",
+          "url": "https://www.liputan6.com/photo/read/8352735/prabowo-berfoto-bersama-wapres-terpilih-andi-amran-sulaiman",
+          "published_at": "2026-12-11T09:36:31.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Ini Isi Sumpah Amran Sulaiman Saat Dilantik Jadi Wapres",
+          "url": "https://news.detik.com/berita/d-8793863/ini-isi-sumpah-amran-sulaiman-saat-dilantik-jadi-wapres",
+          "published_at": "2026-12-11T09:29:18.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Gibran Hadiri Pelantikan Amran Jadi Wapres Baru Prabowo",
+          "url": "https://www.cnnindonesia.com/nasional/20261211160356-32-1437756/gibran-hadiri-pelantikan-amran-jadi-wapres-baru-prabowo",
+          "published_at": "2026-12-11T09:07:31.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo Tiba di Gedung Parlemen Jelang Pelantikan Amran Jadi Wapres",
+          "url": "https://www.cnnindonesia.com/nasional/20261211153112-32-1437735/prabowo-tiba-di-gedung-parlemen-jelang-pelantikan-amran-jadi-wapres",
+          "published_at": "2026-12-11T08:35:42.000Z"
+        }
+      ]
+    },
     {
       "id": "loc-20261211-1247-istana-merdeka",
       "place": "Istana Merdeka",
