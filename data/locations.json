@@ -1,9 +1,66 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-10T10:25:51.474Z",
-  "current": "loc-20261207-2057-palembang",
+  "generated_at": "2026-12-11T05:53:31.798Z",
+  "current": "loc-20261211-1247-istana-merdeka",
   "locations": [
+    {
+      "id": "loc-20261211-1247-istana-merdeka",
+      "place": "Istana Merdeka",
+      "city": "Jakarta Pusat",
+      "region": "DKI Jakarta",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -6.1701,
+      "lng": 106.8219,
+      "event_type": "pelantikan",
+      "event_label_id": "Pelantikan",
+      "reported_at": "2026-12-11T05:47:45.000Z",
+      "confidence": 72,
+      "outlet_scores": {
+        "Liputan6": 0.952,
+        "Detik": 1.12,
+        "CNN Indonesia": 1.232
+      },
+      "sources": [
+        {
+          "outlet": "Liputan6",
+          "title": "Usai Pelantikan Wapres, Prabowo Kumpulkan Menteri di Istana",
+          "url": "https://www.liputan6.com/news/read/8352533/usai-pelantikan-wapres-prabowo-kumpulkan-menteri-di-istana",
+          "published_at": "2026-12-11T05:47:45.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Gelar Sidang Kabinet Usai Pelantikan Wapres",
+          "url": "https://news.detik.com/berita/d-8793251/prabowo-gelar-sidang-kabinet-usai-pelantikan-wapres",
+          "published_at": "2026-12-11T04:57:52.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Pemilihan Wapres Digelar, Anggota Kabinet Prabowo Diminta Stand By di Jakarta",
+          "url": "https://news.detik.com/berita/d-8793159/pemilihan-wapres-digelar-anggota-kabinet-prabowo-diminta-stand-by-di-jakarta",
+          "published_at": "2026-12-11T04:14:36.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Kepala Bakom Dukung Jakarta Jadi Smart City Terbaik Dunia",
+          "url": "https://www.liputan6.com/news/read/8352421/kepala-bakom-dukung-jakarta-jadi-smart-city-terbaik-dunia",
+          "published_at": "2026-12-11T03:06:40.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo: Saya Enggak Tahan Lihat Rakyat Susah",
+          "url": "https://www.cnnindonesia.com/nasional/20261210173322-20-1437340/prabowo-saya-enggak-tahan-lihat-rakyat-susah",
+          "published_at": "2026-12-10T10:41:00.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Jelang Pemilihan Wapres, Sugiono Dampingi Prabowo ke Acara Perlinsos",
+          "url": "https://www.cnnindonesia.com/nasional/20261210154603-32-1437264/jelang-pemilihan-wapres-sugiono-dampingi-prabowo-ke-acara-perlinsos",
+          "published_at": "2026-12-10T08:56:05.000Z"
+        }
+      ]
+    },
     {
       "id": "loc-20261207-2057-palembang",
       "place": "Palembang",
