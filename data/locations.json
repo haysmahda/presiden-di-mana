@@ -1,9 +1,54 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-12T14:49:50.498Z",
-  "current": "loc-20261212-0134-pangkalan-tni-au-halim-p",
+  "generated_at": "2026-12-13T06:26:15.265Z",
+  "current": "loc-20261213-1055-papua",
   "locations": [
+    {
+      "id": "loc-20261213-1055-papua",
+      "place": "Papua",
+      "city": "Jayapura",
+      "region": "Papua",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -3.3167,
+      "lng": 138.7,
+      "event_type": "upacara",
+      "event_label_id": "Upacara Kenegaraan",
+      "reported_at": "2026-12-13T03:55:00.000Z",
+      "confidence": 82,
+      "outlet_scores": {
+        "CNN Indonesia": 2.24,
+        "Liputan6": 1.12,
+        "Detik": 1.12
+      },
+      "sources": [
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Ditugaskan Prabowo, Wapres Amran Kunjungi Papua Hari Ini",
+          "url": "https://www.cnnindonesia.com/nasional/20261213105138-20-1438235/ditugaskan-prabowo-wapres-amran-kunjungi-papua-hari-ini",
+          "published_at": "2026-12-13T03:55:00.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Ada Tugas Khusus Prabowo, Amran Terbang ke Papua",
+          "url": "https://www.liputan6.com/news/read/8353407/ada-tugas-khusus-prabowo-amran-terbang-ke-papua",
+          "published_at": "2026-12-13T03:33:00.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Jadi Wapres, Amran Ditugaskan Prabowo ke Papua Hari Ini",
+          "url": "https://news.detik.com/berita/d-8795810/jadi-wapres-amran-ditugaskan-prabowo-ke-papua-hari-ini",
+          "published_at": "2026-12-13T02:23:30.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Deret Kegiatan Amran Usai Resmi Jadi Wapres Pendamping Prabowo",
+          "url": "https://www.cnnindonesia.com/nasional/20261213073622-32-1438194/deret-kegiatan-amran-usai-resmi-jadi-wapres-pendamping-prabowo",
+          "published_at": "2026-12-13T00:50:04.000Z"
+        }
+      ]
+    },
     {
       "id": "loc-20261212-0134-pangkalan-tni-au-halim-p",
       "place": "Pangkalan TNI AU Halim Perdanakusuma",
