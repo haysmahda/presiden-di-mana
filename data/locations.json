@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-19T12:12:11.284Z",
+  "generated_at": "2026-12-19T17:09:09.243Z",
   "current": "loc-20261218-2330-hambalang",
   "locations": [
     {
@@ -13,15 +13,41 @@
       "country_code": "ID",
       "lat": -6.5333,
       "lng": 106.9167,
-      "event_type": "kenegaraan",
-      "event_label_id": "Kegiatan Kenegaraan",
-      "reported_at": "2026-12-18T16:30:36.000Z",
-      "confidence": 88,
+      "event_type": "militer",
+      "event_label_id": "Kegiatan Militer",
+      "reported_at": "2026-12-19T16:07:51.000Z",
+      "confidence": 98,
       "outlet_scores": {
         "CNN Indonesia": 2.72,
-        "Liputan6": 2.72
+        "Liputan6": 2.72,
+        "Detik": 2.72,
+        "Antara News": 4.08
       },
       "sources": [
+        {
+          "outlet": "Liputan6",
+          "title": "Prabowo Panggil Panglima TNI dan Kapolri ke Hambalang, Bahas Nataru",
+          "url": "https://www.liputan6.com/news/read/8357219/prabowo-panggil-panglima-tni-dan-kapolri-ke-hambalang-bahas-nataru",
+          "published_at": "2026-12-19T16:07:51.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo Panggil Sejumlah Tokoh ke Hambalang Bahas Kesiapan Nataru",
+          "url": "https://www.cnnindonesia.com/nasional/20261219224658-32-1440977/prabowo-panggil-sejumlah-tokoh-ke-hambalang-bahas-kesiapan-nataru",
+          "published_at": "2026-12-19T15:57:47.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Gelar Rapat di Hambalang, Bahas Kesiapan Nataru dan Keamanan Daerah",
+          "url": "https://news.detik.com/berita/d-8805486/prabowo-gelar-rapat-di-hambalang-bahas-kesiapan-nataru-dan-keamanan-daerah",
+          "published_at": "2026-12-19T14:52:47.000Z"
+        },
+        {
+          "outlet": "Antara News",
+          "title": "Prabowo gelar rapat di Hambalang bahas persiapan Natal dan Tahun Baru",
+          "url": "https://www.antaranews.com/berita/5929229/prabowo-gelar-rapat-di-hambalang-bahas-persiapan-natal-dan-tahun-baru",
+          "published_at": "2026-12-19T14:48:23.000Z"
+        },
         {
           "outlet": "CNN Indonesia",
           "title": "Bareskrim Ungkap 5 Sosok Pemberi Info Prabowo: Pekerja di Hambalang",
