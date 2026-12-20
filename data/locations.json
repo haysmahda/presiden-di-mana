@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-20T14:37:23.843Z",
+  "generated_at": "2026-12-20T20:06:22.149Z",
   "current": "loc-20261218-2330-hambalang",
   "locations": [
     {
@@ -13,9 +13,9 @@
       "country_code": "ID",
       "lat": -6.5333,
       "lng": 106.9167,
-      "event_type": "militer",
-      "event_label_id": "Kegiatan Militer",
-      "reported_at": "2026-12-19T16:07:51.000Z",
+      "event_type": "rapat",
+      "event_label_id": "Rapat Kabinet",
+      "reported_at": "2026-12-20T16:00:11.000Z",
       "confidence": 98,
       "outlet_scores": {
         "CNN Indonesia": 2.72,
@@ -24,6 +24,18 @@
         "Antara News": 4.08
       },
       "sources": [
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo Ratas di Hambalang Bahas Kesiapan Pasokan Energi Saat Nataru",
+          "url": "https://www.cnnindonesia.com/nasional/20261220221840-32-1441180/prabowo-ratas-di-hambalang-bahas-kesiapan-pasokan-energi-saat-nataru",
+          "published_at": "2026-12-20T16:00:11.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Rapat di Hambalang, Prabowo Minta Kesiapan BBM hingga Listrik Jelang Nataru",
+          "url": "https://news.detik.com/berita/d-8806628/rapat-di-hambalang-prabowo-minta-kesiapan-bbm-hingga-listrik-jelang-nataru",
+          "published_at": "2026-12-20T15:03:01.000Z"
+        },
         {
           "outlet": "Liputan6",
           "title": "Prabowo Panggil Panglima TNI dan Kapolri ke Hambalang, Bahas Nataru",
