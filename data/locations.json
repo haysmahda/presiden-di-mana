@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-21T05:43:01.780Z",
+  "generated_at": "2026-12-21T15:27:19.580Z",
   "current": "loc-20261218-2330-hambalang",
   "locations": [
     {
@@ -15,7 +15,7 @@
       "lng": 106.9167,
       "event_type": "rapat",
       "event_label_id": "Rapat Kabinet",
-      "reported_at": "2026-12-20T16:00:11.000Z",
+      "reported_at": "2026-12-21T14:31:38.000Z",
       "confidence": 98,
       "outlet_scores": {
         "CNN Indonesia": 2.72,
@@ -24,6 +24,42 @@
         "Antara News": 4.08
       },
       "sources": [
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Terima Jaksa Agung di Hambalang, Minta Satgas PKH Digaspol",
+          "url": "https://news.detik.com/berita/d-8808277/prabowo-terima-jaksa-agung-di-hambalang-minta-satgas-pkh-digaspol",
+          "published_at": "2026-12-21T14:31:38.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo Panggil Jaksa Agung ke Hambalang, Minta Lanjut Tertibkan Hutan",
+          "url": "https://www.cnnindonesia.com/nasional/20261221193806-12-1441562/prabowo-panggil-jaksa-agung-ke-hambalang-minta-lanjut-tertibkan-hutan",
+          "published_at": "2026-12-21T12:57:26.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Kumpulkan Tim Ekonomi, Prabowo Minta Update Kondisi Jelang Akhir Tahun",
+          "url": "https://www.cnnindonesia.com/nasional/20261221190247-20-1441547/kumpulkan-tim-ekonomi-prabowo-minta-update-kondisi-jelang-akhir-tahun",
+          "published_at": "2026-12-21T12:37:58.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Di Hambalang, Prabowo Rapat Bahas Kondisi Ekonomi Akhir 2026",
+          "url": "https://news.detik.com/berita/d-8808123/di-hambalang-prabowo-rapat-bahas-kondisi-ekonomi-akhir-2026",
+          "published_at": "2026-12-21T12:34:11.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Jajaran Kabinet Tiba di Hambalang, Hadiri Rapat Dipimpin Prabowo",
+          "url": "https://news.detik.com/berita/d-8807718/jajaran-kabinet-tiba-di-hambalang-hadiri-rapat-dipimpin-prabowo",
+          "published_at": "2026-12-21T09:16:19.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo Panggil Amran dan Jajaran Kabinet ke Hambalang Sore Ini",
+          "url": "https://www.cnnindonesia.com/nasional/20261221152143-32-1441454/prabowo-panggil-amran-dan-jajaran-kabinet-ke-hambalang-sore-ini",
+          "published_at": "2026-12-21T08:35:07.000Z"
+        },
         {
           "outlet": "CNN Indonesia",
           "title": "Prabowo Ratas di Hambalang Bahas Kesiapan Pasokan Energi Saat Nataru",
@@ -35,42 +71,6 @@
           "title": "Rapat di Hambalang, Prabowo Minta Kesiapan BBM hingga Listrik Jelang Nataru",
           "url": "https://news.detik.com/berita/d-8806628/rapat-di-hambalang-prabowo-minta-kesiapan-bbm-hingga-listrik-jelang-nataru",
           "published_at": "2026-12-20T15:03:01.000Z"
-        },
-        {
-          "outlet": "Liputan6",
-          "title": "Prabowo Panggil Panglima TNI dan Kapolri ke Hambalang, Bahas Nataru",
-          "url": "https://www.liputan6.com/news/read/8357219/prabowo-panggil-panglima-tni-dan-kapolri-ke-hambalang-bahas-nataru",
-          "published_at": "2026-12-19T16:07:51.000Z"
-        },
-        {
-          "outlet": "CNN Indonesia",
-          "title": "Prabowo Panggil Sejumlah Tokoh ke Hambalang Bahas Kesiapan Nataru",
-          "url": "https://www.cnnindonesia.com/nasional/20261219224658-32-1440977/prabowo-panggil-sejumlah-tokoh-ke-hambalang-bahas-kesiapan-nataru",
-          "published_at": "2026-12-19T15:57:47.000Z"
-        },
-        {
-          "outlet": "Detik",
-          "title": "Prabowo Gelar Rapat di Hambalang, Bahas Kesiapan Nataru dan Keamanan Daerah",
-          "url": "https://news.detik.com/berita/d-8805486/prabowo-gelar-rapat-di-hambalang-bahas-kesiapan-nataru-dan-keamanan-daerah",
-          "published_at": "2026-12-19T14:52:47.000Z"
-        },
-        {
-          "outlet": "Antara News",
-          "title": "Prabowo gelar rapat di Hambalang bahas persiapan Natal dan Tahun Baru",
-          "url": "https://www.antaranews.com/berita/5929229/prabowo-gelar-rapat-di-hambalang-bahas-persiapan-natal-dan-tahun-baru",
-          "published_at": "2026-12-19T14:48:23.000Z"
-        },
-        {
-          "outlet": "CNN Indonesia",
-          "title": "Bareskrim Ungkap 5 Sosok Pemberi Info Prabowo: Pekerja di Hambalang",
-          "url": "https://www.cnnindonesia.com/nasional/20261218223611-12-1440715/bareskrim-ungkap-5-sosok-pemberi-info-prabowo-pekerja-di-hambalang",
-          "published_at": "2026-12-18T16:30:36.000Z"
-        },
-        {
-          "outlet": "Liputan6",
-          "title": "Cara Tersangka Makar Cari Info dari Pekerja Rumah Prabowo di Hambalang",
-          "url": "https://www.liputan6.com/news/read/8356857/cara-tersangka-makar-cari-info-dari-pekerja-rumah-prabowo-di-hambalang",
-          "published_at": "2026-12-18T16:09:19.000Z"
         }
       ]
     },
