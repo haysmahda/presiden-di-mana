@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-21T23:01:45.047Z",
+  "generated_at": "2026-12-22T06:45:26.567Z",
   "current": "loc-20261218-2330-hambalang",
   "locations": [
     {
@@ -15,7 +15,7 @@
       "lng": 106.9167,
       "event_type": "rapat",
       "event_label_id": "Rapat Kabinet",
-      "reported_at": "2026-12-21T14:31:38.000Z",
+      "reported_at": "2026-12-22T00:06:19.000Z",
       "confidence": 98,
       "outlet_scores": {
         "CNN Indonesia": 2.72,
@@ -24,6 +24,12 @@
         "Antara News": 4.08
       },
       "sources": [
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Ratas di Hambalang Senin Sore hingga Malam Bahas Nataru-Satgas PKH",
+          "url": "https://www.cnnindonesia.com/nasional/20261222062909-32-1441642/ratas-di-hambalang-senin-sore-hingga-malam-bahas-nataru-satgas-pkh",
+          "published_at": "2026-12-22T00:06:19.000Z"
+        },
         {
           "outlet": "Detik",
           "title": "Prabowo Terima Jaksa Agung di Hambalang, Minta Satgas PKH Digaspol",
@@ -65,12 +71,6 @@
           "title": "Prabowo Ratas di Hambalang Bahas Kesiapan Pasokan Energi Saat Nataru",
           "url": "https://www.cnnindonesia.com/nasional/20261220221840-32-1441180/prabowo-ratas-di-hambalang-bahas-kesiapan-pasokan-energi-saat-nataru",
           "published_at": "2026-12-20T16:00:11.000Z"
-        },
-        {
-          "outlet": "Detik",
-          "title": "Rapat di Hambalang, Prabowo Minta Kesiapan BBM hingga Listrik Jelang Nataru",
-          "url": "https://news.detik.com/berita/d-8806628/rapat-di-hambalang-prabowo-minta-kesiapan-bbm-hingga-listrik-jelang-nataru",
-          "published_at": "2026-12-20T15:03:01.000Z"
         }
       ]
     },
