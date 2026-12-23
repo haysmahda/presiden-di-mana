@@ -1,9 +1,59 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-23T02:23:37.363Z",
-  "current": "loc-20261218-2330-hambalang",
+  "generated_at": "2026-12-23T11:30:29.518Z",
+  "current": "loc-20261223-1413-malang",
   "locations": [
+    {
+      "id": "loc-20261223-1413-malang",
+      "place": "Malang",
+      "city": "Malang",
+      "region": "Jawa Timur",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -7.9666,
+      "lng": 112.6326,
+      "event_type": "peresmian",
+      "event_label_id": "Peresmian",
+      "reported_at": "2026-12-23T07:13:08.000Z",
+      "confidence": 52,
+      "outlet_scores": {
+        "Detik": 1.24,
+        "Liputan6": 0.682
+      },
+      "sources": [
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Izinkan Menteri Libur Akhir Tahun 2 Hari Asal Bisa Dihubungi",
+          "url": "https://news.detik.com/berita/d-8810775/prabowo-izinkan-menteri-libur-akhir-tahun-2-hari-asal-bisa-dihubungi",
+          "published_at": "2026-12-23T07:13:08.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Prabowo soal Persaingan Kursi Wapres Mendatang: Lulusan TN vs Lulusan TN",
+          "url": "https://www.liputan6.com/news/read/8359185/prabowo-soal-persaingan-kursi-wapres-mendatang-lulusan-tn-vs-lulusan-tn",
+          "published_at": "2026-12-23T07:08:01.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Resmikan Akad Massal 71 Ribu Rumah Subsidi dan KUR Perumahan Rp 1 T",
+          "url": "https://news.detik.com/berita/d-8810637/prabowo-resmikan-akad-massal-71-ribu-rumah-subsidi-dan-kur-perumahan-rp-1-t",
+          "published_at": "2026-12-23T06:12:45.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Teriakan '2 Periode' Muncul di Acara Rumah Subsidi, Prabowo Respons Begini",
+          "url": "https://news.detik.com/berita/d-8810564/teriakan-2-periode-muncul-di-acara-rumah-subsidi-prabowo-respons-begini",
+          "published_at": "2026-12-23T05:30:28.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Hadiri Akad Massal 71 Ribu KPR Rumah Subsidi di Malang",
+          "url": "https://news.detik.com/berita/d-8810382/prabowo-hadiri-akad-massal-71-ribu-kpr-rumah-subsidi-di-malang",
+          "published_at": "2026-12-23T04:00:29.000Z"
+        }
+      ]
+    },
     {
       "id": "loc-20261218-2330-hambalang",
       "place": "Hambalang",
