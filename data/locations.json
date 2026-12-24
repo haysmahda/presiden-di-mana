@@ -1,9 +1,48 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-24T08:53:37.431Z",
-  "current": "loc-20261223-1413-malang",
+  "generated_at": "2026-12-24T17:16:46.681Z",
+  "current": "loc-20261224-2210-hambalang",
   "locations": [
+    {
+      "id": "loc-20261224-2210-hambalang",
+      "place": "Hambalang",
+      "city": "Bogor",
+      "region": "Jawa Barat",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -6.5333,
+      "lng": 106.9167,
+      "event_type": "kenegaraan",
+      "event_label_id": "Kegiatan Kenegaraan",
+      "reported_at": "2026-12-24T15:10:00.000Z",
+      "confidence": 96,
+      "outlet_scores": {
+        "CNN Indonesia": 2.72,
+        "Liputan6": 2.72,
+        "Detik": 2.72
+      },
+      "sources": [
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo Kumpulkan Menteri di Hambalang, Bahas Ekonomi dan Agenda 2027",
+          "url": "https://www.cnnindonesia.com/nasional/20261224214700-32-1442772/prabowo-kumpulkan-menteri-di-hambalang-bahas-ekonomi-dan-agenda-2027",
+          "published_at": "2026-12-24T15:10:00.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Prabowo Kumpulkan Wapres hingga Kapolri di Hambalang",
+          "url": "https://www.liputan6.com/news/read/8359877/prabowo-kumpulkan-wapres-hingga-kapolri-di-hambalang",
+          "published_at": "2026-12-24T15:06:25.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Rapat Bareng Wapres-Menteri di Hambalang, Bahas Rencana Kerja 2027",
+          "url": "https://news.detik.com/berita/d-8812802/prabowo-rapat-bareng-wapres-menteri-di-hambalang-bahas-rencana-kerja-2027",
+          "published_at": "2026-12-24T14:36:43.000Z"
+        }
+      ]
+    },
     {
       "id": "loc-20261223-1413-malang",
       "place": "Malang",
