@@ -1,9 +1,116 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-28T06:39:36.778Z",
-  "current": "loc-20261226-2100-hambalang",
+  "generated_at": "2026-12-28T19:02:50.703Z",
+  "current": "loc-20261228-2137-jayapura",
   "locations": [
+    {
+      "id": "loc-20261228-2137-jayapura",
+      "place": "Jayapura",
+      "city": "Jayapura",
+      "region": "Papua",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -2.5337,
+      "lng": 140.7181,
+      "event_type": "peresmian",
+      "event_label_id": "Peresmian",
+      "reported_at": "2026-12-28T14:37:16.000Z",
+      "confidence": 84,
+      "outlet_scores": {
+        "Detik": 1.86,
+        "CNN Indonesia": 1.86,
+        "Liputan6": 1.12
+      },
+      "sources": [
+        {
+          "outlet": "Detik",
+          "title": "Wamendagri Ribka Haluk Dampingi Presiden Prabowo Resmikan RSUP Jayapura",
+          "url": "https://news.detik.com/berita/d-8817562/wamendagri-ribka-haluk-dampingi-presiden-prabowo-resmikan-rsup-jayapura",
+          "published_at": "2026-12-28T14:37:16.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Bangga 50% Dokter di RSUP Jayapura Orang Asli Papua",
+          "url": "https://news.detik.com/berita/d-8817560/prabowo-bangga-50-dokter-di-rsup-jayapura-orang-asli-papua",
+          "published_at": "2026-12-28T14:33:26.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo Janji Percepat Pembangunan di Papua",
+          "url": "https://www.cnnindonesia.com/nasional/20261228164657-32-1443746/prabowo-janji-percepat-pembangunan-di-papua",
+          "published_at": "2026-12-28T10:22:17.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Prabowo Soroti Potensi 4 Juta Hektare Sagu di Papua",
+          "url": "https://www.liputan6.com/news/read/8361262/prabowo-soroti-potensi-4-juta-hektare-sagu-di-papua",
+          "published_at": "2026-12-28T10:19:00.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo Resmikan RSUP Jayapura: Kualitasnya Seperti RSCM",
+          "url": "https://www.cnnindonesia.com/nasional/20261228161309-20-1443709/prabowo-resmikan-rsup-jayapura-kualitasnya-seperti-rscm",
+          "published_at": "2026-12-28T09:27:06.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Bahagia Resmikan RSUP Jayapura: Kualitasnya Seperti RSCM",
+          "url": "https://news.detik.com/berita/d-8817016/prabowo-bahagia-resmikan-rsup-jayapura-kualitasnya-seperti-rscm",
+          "published_at": "2026-12-28T09:01:33.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Bertekad Bangun Papua Besar-besaran: Jangan Lebih dari 2-3 Tahun",
+          "url": "https://news.detik.com/berita/d-8816986/prabowo-bertekad-bangun-papua-besar-besaran-jangan-lebih-dari-2-3-tahun",
+          "published_at": "2026-12-28T08:49:06.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Prabowo Resmikan RSUP Jayapura, Rumah Sakit Rujukan di Indonesia Timur",
+          "url": "https://news.detik.com/berita/d-8816944/prabowo-resmikan-rsup-jayapura-rumah-sakit-rujukan-di-indonesia-timur",
+          "published_at": "2026-12-28T08:34:26.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-20261228-1739-monumen-nasional",
+      "place": "Monumen Nasional",
+      "city": "Jakarta Pusat",
+      "region": "DKI Jakarta",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -6.1754,
+      "lng": 106.8272,
+      "event_type": "kenegaraan",
+      "event_label_id": "Kegiatan Kenegaraan",
+      "reported_at": "2026-12-28T10:39:52.000Z",
+      "confidence": 47,
+      "outlet_scores": {
+        "Liputan6": 1.02,
+        "CNN Indonesia": 0.616
+      },
+      "sources": [
+        {
+          "outlet": "Liputan6",
+          "title": "Bantuan Presiden untuk Masyarakat Warnai Perayaan Natal di Kawasan Monas",
+          "url": "https://www.liputan6.com/photo/read/8361273/bantuan-presiden-untuk-masyarakat-warnai-perayaan-natal-di-kawasan-monas",
+          "published_at": "2026-12-28T10:39:52.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo: 50 Persen Siswa Tak Sarapan saat Pergi ke Sekolah",
+          "url": "https://www.cnnindonesia.com/nasional/20261228163449-20-1443737/prabowo-50-persen-siswa-tak-sarapan-saat-pergi-ke-sekolah",
+          "published_at": "2026-12-28T10:05:13.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Tersangka Nur Eko Ajukan Praperadilan, Bantah Kasus Penyadapan Prabowo",
+          "url": "https://www.cnnindonesia.com/nasional/20261228124307-12-1443601/tersangka-nur-eko-ajukan-praperadilan-bantah-kasus-penyadapan-prabowo",
+          "published_at": "2026-12-28T06:12:01.000Z"
+        }
+      ]
+    },
     {
       "id": "loc-20261226-2100-hambalang",
       "place": "Hambalang",
