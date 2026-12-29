@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-28T19:02:50.703Z",
+  "generated_at": "2026-12-29T02:58:05.390Z",
   "current": "loc-20261228-2137-jayapura",
   "locations": [
     {
@@ -15,14 +15,27 @@
       "lng": 140.7181,
       "event_type": "peresmian",
       "event_label_id": "Peresmian",
-      "reported_at": "2026-12-28T14:37:16.000Z",
-      "confidence": 84,
+      "reported_at": "2026-12-29T02:15:44.000Z",
+      "confidence": 95,
       "outlet_scores": {
         "Detik": 1.86,
         "CNN Indonesia": 1.86,
-        "Liputan6": 1.12
+        "Liputan6": 1.12,
+        "Antara News": 2.79
       },
       "sources": [
+        {
+          "outlet": "Antara News",
+          "title": "Presiden Prabowo resmikan RSUP Jayapura",
+          "url": "https://www.antaranews.com/foto/5940740/presiden-prabowo-resmikan-rsup-jayapura",
+          "published_at": "2026-12-29T02:15:44.000Z"
+        },
+        {
+          "outlet": "Antara News",
+          "title": "Politik kemarin, Prabowo bangun Papua hingga RUU Pemilu 80 persen",
+          "url": "https://www.antaranews.com/berita/5940701/politik-kemarin-prabowo-bangun-papua-hingga-ruu-pemilu-80-persen",
+          "published_at": "2026-12-29T01:37:17.000Z"
+        },
         {
           "outlet": "Detik",
           "title": "Wamendagri Ribka Haluk Dampingi Presiden Prabowo Resmikan RSUP Jayapura",
@@ -58,18 +71,38 @@
           "title": "Prabowo Bahagia Resmikan RSUP Jayapura: Kualitasnya Seperti RSCM",
           "url": "https://news.detik.com/berita/d-8817016/prabowo-bahagia-resmikan-rsup-jayapura-kualitasnya-seperti-rscm",
           "published_at": "2026-12-28T09:01:33.000Z"
+        }
+      ]
+    },
+    {
+      "id": "loc-20261229-0747-ambon",
+      "place": "Ambon",
+      "city": "Ambon",
+      "region": "Maluku",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -3.6954,
+      "lng": 128.1814,
+      "event_type": "peresmian",
+      "event_label_id": "Peresmian",
+      "reported_at": "2026-12-29T00:47:21.000Z",
+      "confidence": 70,
+      "outlet_scores": {
+        "Liputan6": 1.12,
+        "Antara News": 2.046
+      },
+      "sources": [
+        {
+          "outlet": "Liputan6",
+          "title": "Usai dari Papua, Prabowo Lanjutkan Perjalanan ke Maluku",
+          "url": "https://www.liputan6.com/news/read/8361434/usai-dari-papua-prabowo-lanjutkan-perjalanan-ke-maluku",
+          "published_at": "2026-12-29T00:47:21.000Z"
         },
         {
-          "outlet": "Detik",
-          "title": "Prabowo Bertekad Bangun Papua Besar-besaran: Jangan Lebih dari 2-3 Tahun",
-          "url": "https://news.detik.com/berita/d-8816986/prabowo-bertekad-bangun-papua-besar-besaran-jangan-lebih-dari-2-3-tahun",
-          "published_at": "2026-12-28T08:49:06.000Z"
-        },
-        {
-          "outlet": "Detik",
-          "title": "Prabowo Resmikan RSUP Jayapura, Rumah Sakit Rujukan di Indonesia Timur",
-          "url": "https://news.detik.com/berita/d-8816944/prabowo-resmikan-rsup-jayapura-rumah-sakit-rujukan-di-indonesia-timur",
-          "published_at": "2026-12-28T08:34:26.000Z"
+          "outlet": "Antara News",
+          "title": "Presiden Prabowo direncanakan kunjungi Maluku Tenggara dan Tual",
+          "url": "https://www.antaranews.com/berita/5940644/presiden-prabowo-direncanakan-kunjungi-maluku-tenggara-dan-tual",
+          "published_at": "2026-12-29T00:19:44.000Z"
         }
       ]
     },
