@@ -1,9 +1,41 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-29T02:58:05.390Z",
-  "current": "loc-20261228-2137-jayapura",
+  "generated_at": "2026-12-29T12:35:16.701Z",
+  "current": "loc-20261229-1826-papua",
   "locations": [
+    {
+      "id": "loc-20261229-1826-papua",
+      "place": "Papua",
+      "city": "Jayapura",
+      "region": "Papua",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -3.3167,
+      "lng": 138.7,
+      "event_type": "kenegaraan",
+      "event_label_id": "Kegiatan Kenegaraan",
+      "reported_at": "2026-12-29T11:26:42.000Z",
+      "confidence": 69,
+      "outlet_scores": {
+        "CNN Indonesia": 2.24,
+        "Liputan6": 0.84
+      },
+      "sources": [
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Momen Prabowo Bagikan Mainan di Sela Kunjungan di Papua",
+          "url": "https://www.cnnindonesia.com/nasional/20261229180429-24-1444168/momen-prabowo-bagikan-mainan-di-sela-kunjungan-di-papua",
+          "published_at": "2026-12-29T11:26:42.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Kado Natal Prabowo untuk Anak-Anak Papua",
+          "url": "https://www.liputan6.com/news/read/8361621/kado-natal-prabowo-untuk-anak-anak-papua",
+          "published_at": "2026-12-29T06:45:56.000Z"
+        }
+      ]
+    },
     {
       "id": "loc-20261228-2137-jayapura",
       "place": "Jayapura",
