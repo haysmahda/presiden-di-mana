@@ -1,9 +1,41 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-29T12:35:16.701Z",
-  "current": "loc-20261229-1826-papua",
+  "generated_at": "2026-12-29T21:13:49.585Z",
+  "current": "loc-20261229-2352-istana-merdeka",
   "locations": [
+    {
+      "id": "loc-20261229-2352-istana-merdeka",
+      "place": "Istana Merdeka",
+      "city": "Jakarta Pusat",
+      "region": "DKI Jakarta",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "lat": -6.1701,
+      "lng": 106.8219,
+      "event_type": "rapat",
+      "event_label_id": "Rapat Kabinet",
+      "reported_at": "2026-12-29T16:52:49.000Z",
+      "confidence": 93,
+      "outlet_scores": {
+        "Antara News": 4.08,
+        "Detik": 2.72
+      },
+      "sources": [
+        {
+          "outlet": "Antara News",
+          "title": "Di Istana Merdeka, Prabowo kumpulkan pimpinan TNI dan Polri",
+          "url": "https://www.antaranews.com/berita/5942030/di-istana-merdeka-prabowo-kumpulkan-pimpinan-tni-dan-polri",
+          "published_at": "2026-12-29T16:52:49.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Usai Kunker Maluku, Prabowo Rapat Bareng Kapolri-Panglima TNI di Istana Merdeka",
+          "url": "https://news.detik.com/berita/d-8819215/usai-kunker-maluku-prabowo-rapat-bareng-kapolri-panglima-tni-di-istana-merdeka",
+          "published_at": "2026-12-29T16:23:19.000Z"
+        }
+      ]
+    },
     {
       "id": "loc-20261229-1826-papua",
       "place": "Papua",
