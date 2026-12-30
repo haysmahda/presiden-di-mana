@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-30T02:42:39.546Z",
+  "generated_at": "2026-12-30T11:54:27.024Z",
   "current": "loc-20261229-2352-istana-merdeka",
   "locations": [
     {
@@ -15,14 +15,33 @@
       "lng": 106.8219,
       "event_type": "rapat",
       "event_label_id": "Rapat Kabinet",
-      "reported_at": "2026-12-30T02:16:49.000Z",
-      "confidence": 97,
+      "reported_at": "2026-12-30T10:40:59.000Z",
+      "confidence": 98,
       "outlet_scores": {
         "Antara News": 4.08,
         "Detik": 2.72,
-        "Setkab": 2.244
+        "Setkab": 2.244,
+        "CNN Indonesia": 0.952
       },
       "sources": [
+        {
+          "outlet": "Detik",
+          "title": "Menag Cerita Senangnya Anak-anak Papua Rayakan Natal Bareng Prabowo di Istana",
+          "url": "https://news.detik.com/berita/d-8820376/menag-cerita-senangnya-anak-anak-papua-rayakan-natal-bareng-prabowo-di-istana",
+          "published_at": "2026-12-30T10:40:59.000Z"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo Jamu 60 Anak Panti Asuhan di Istana Jakarta",
+          "url": "https://www.cnnindonesia.com/nasional/20261230162006-20-1444526/prabowo-jamu-60-anak-panti-asuhan-di-istana-jakarta",
+          "published_at": "2026-12-30T09:35:37.000Z"
+        },
+        {
+          "outlet": "Detik",
+          "title": "Menlu Menghadap Prabowo di Istana, Lapor Situasi Kuba Usai Diserang AS",
+          "url": "https://news.detik.com/berita/d-8820034/menlu-menghadap-prabowo-di-istana-lapor-situasi-kuba-usai-diserang-as",
+          "published_at": "2026-12-30T07:59:58.000Z"
+        },
         {
           "outlet": "Setkab",
           "title": "Usai Kunjungan Kerja ke Papua dan Maluku, Presiden Prabowo Langsung Kumpulkan Pimpinan TNI-Polri di Istana",
