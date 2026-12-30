@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-29T21:13:49.585Z",
+  "generated_at": "2026-12-30T02:42:39.546Z",
   "current": "loc-20261229-2352-istana-merdeka",
   "locations": [
     {
@@ -15,13 +15,26 @@
       "lng": 106.8219,
       "event_type": "rapat",
       "event_label_id": "Rapat Kabinet",
-      "reported_at": "2026-12-29T16:52:49.000Z",
-      "confidence": 93,
+      "reported_at": "2026-12-30T02:16:49.000Z",
+      "confidence": 97,
       "outlet_scores": {
         "Antara News": 4.08,
-        "Detik": 2.72
+        "Detik": 2.72,
+        "Setkab": 2.244
       },
       "sources": [
+        {
+          "outlet": "Setkab",
+          "title": "Usai Kunjungan Kerja ke Papua dan Maluku, Presiden Prabowo Langsung Kumpulkan Pimpinan TNI-Polri di Istana",
+          "url": "https://setkab.go.id/usai-kunjungan-kerja-ke-papua-dan-maluku-presiden-prabowo-langsung-kumpulkan-pimpinan-tni-polri-di-istana/",
+          "published_at": "2026-12-30T02:16:49.000Z"
+        },
+        {
+          "outlet": "Antara News",
+          "title": "Politik kemarin, ratas pimpinan TNI-Polri hingga Megawati kecam AS",
+          "url": "https://www.antaranews.com/berita/5942261/politik-kemarin-ratas-pimpinan-tni-polri-hingga-megawati-kecam-as",
+          "published_at": "2026-12-30T01:17:53.000Z"
+        },
         {
           "outlet": "Antara News",
           "title": "Di Istana Merdeka, Prabowo kumpulkan pimpinan TNI dan Polri",
@@ -33,6 +46,12 @@
           "title": "Usai Kunker Maluku, Prabowo Rapat Bareng Kapolri-Panglima TNI di Istana Merdeka",
           "url": "https://news.detik.com/berita/d-8819215/usai-kunker-maluku-prabowo-rapat-bareng-kapolri-panglima-tni-di-istana-merdeka",
           "published_at": "2026-12-29T16:23:19.000Z"
+        },
+        {
+          "outlet": "Setkab",
+          "title": "Berbagi Sukacita Natal, Istana Hadirkan Berkat Natal untuk Rakyat di Sejumlah Titik di Indonesia",
+          "url": "https://setkab.go.id/berbagi-sukacita-natal-istana-hadirkan-berkat-natal-untuk-rakyat-di-sejumlah-titik-di-indonesia/",
+          "published_at": "2026-12-29T02:20:46.000Z"
         }
       ]
     },
@@ -45,15 +64,27 @@
       "country_code": "ID",
       "lat": -3.3167,
       "lng": 138.7,
-      "event_type": "kenegaraan",
-      "event_label_id": "Kegiatan Kenegaraan",
-      "reported_at": "2026-12-29T11:26:42.000Z",
-      "confidence": 69,
+      "event_type": "rapat",
+      "event_label_id": "Rapat Kabinet",
+      "reported_at": "2026-12-29T23:32:11.000Z",
+      "confidence": 74,
       "outlet_scores": {
         "CNN Indonesia": 2.24,
-        "Liputan6": 0.84
+        "Liputan6": 1.232
       },
       "sources": [
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo Kumpulkan Petinggi TNI-Polri di Istana Sepulang dari Papua",
+          "url": "https://www.cnnindonesia.com/nasional/20261230062432-20-1444266/prabowo-kumpulkan-petinggi-tni-polri-di-istana-sepulang-dari-papua",
+          "published_at": "2026-12-29T23:32:11.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Prabowo Kumpulkan Pimpinan TNI-Polri di Istana",
+          "url": "https://www.liputan6.com/news/read/8361995/prabowo-kumpulkan-pimpinan-tni-polri-di-istana",
+          "published_at": "2026-12-29T22:11:59.000Z"
+        },
         {
           "outlet": "CNN Indonesia",
           "title": "Momen Prabowo Bagikan Mainan di Sela Kunjungan di Papua",
