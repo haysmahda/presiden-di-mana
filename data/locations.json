@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-30T11:54:27.024Z",
+  "generated_at": "2026-12-30T19:34:13.808Z",
   "current": "loc-20261229-2352-istana-merdeka",
   "locations": [
     {
@@ -15,15 +15,28 @@
       "lng": 106.8219,
       "event_type": "rapat",
       "event_label_id": "Rapat Kabinet",
-      "reported_at": "2026-12-30T10:40:59.000Z",
+      "reported_at": "2026-12-30T14:25:15.000Z",
       "confidence": 98,
       "outlet_scores": {
         "Antara News": 4.08,
         "Detik": 2.72,
         "Setkab": 2.244,
-        "CNN Indonesia": 0.952
+        "CNN Indonesia": 0.952,
+        "Liputan6": 0.952
       },
       "sources": [
+        {
+          "outlet": "Detik",
+          "title": "Rano Karno Ungkap Rencana Prabowo Hadiri Perayaan Tahun Baru di HI",
+          "url": "https://news.detik.com/berita/d-8820684/rano-karno-ungkap-rencana-prabowo-hadiri-perayaan-tahun-baru-di-hi",
+          "published_at": "2026-12-30T14:25:15.000Z"
+        },
+        {
+          "outlet": "Liputan6",
+          "title": "Momen Natal di Istana, Prabowo Ajak Anak Panti Bermimpi Besar",
+          "url": "https://www.liputan6.com/news/read/8362530/momen-natal-di-istana-prabowo-ajak-anak-panti-bermimpi-besar",
+          "published_at": "2026-12-30T13:25:00.000Z"
+        },
         {
           "outlet": "Detik",
           "title": "Menag Cerita Senangnya Anak-anak Papua Rayakan Natal Bareng Prabowo di Istana",
@@ -59,18 +72,6 @@
           "title": "Di Istana Merdeka, Prabowo kumpulkan pimpinan TNI dan Polri",
           "url": "https://www.antaranews.com/berita/5942030/di-istana-merdeka-prabowo-kumpulkan-pimpinan-tni-dan-polri",
           "published_at": "2026-12-29T16:52:49.000Z"
-        },
-        {
-          "outlet": "Detik",
-          "title": "Usai Kunker Maluku, Prabowo Rapat Bareng Kapolri-Panglima TNI di Istana Merdeka",
-          "url": "https://news.detik.com/berita/d-8819215/usai-kunker-maluku-prabowo-rapat-bareng-kapolri-panglima-tni-di-istana-merdeka",
-          "published_at": "2026-12-29T16:23:19.000Z"
-        },
-        {
-          "outlet": "Setkab",
-          "title": "Berbagi Sukacita Natal, Istana Hadirkan Berkat Natal untuk Rakyat di Sejumlah Titik di Indonesia",
-          "url": "https://setkab.go.id/berbagi-sukacita-natal-istana-hadirkan-berkat-natal-untuk-rakyat-di-sejumlah-titik-di-indonesia/",
-          "published_at": "2026-12-29T02:20:46.000Z"
         }
       ]
     },
