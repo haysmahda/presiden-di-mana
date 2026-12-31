@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "sample_data": false,
-  "generated_at": "2026-12-31T09:28:23.885Z",
+  "generated_at": "2026-12-31T17:55:05.202Z",
   "current": "loc-20261229-2352-istana-merdeka",
   "locations": [
     {
@@ -15,7 +15,7 @@
       "lng": 106.8219,
       "event_type": "rapat",
       "event_label_id": "Rapat Kabinet",
-      "reported_at": "2026-12-30T14:25:15.000Z",
+      "reported_at": "2026-12-31T13:50:42.000Z",
       "confidence": 98,
       "outlet_scores": {
         "Antara News": 4.08,
@@ -25,6 +25,12 @@
         "Liputan6": 0.952
       },
       "sources": [
+        {
+          "outlet": "CNN Indonesia",
+          "title": "Prabowo Absen Hadiri Perayaan Tahun Baru 2027 di Bundaran HI Jakarta",
+          "url": "https://www.cnnindonesia.com/nasional/20261231202844-20-1445052/prabowo-absen-hadiri-perayaan-tahun-baru-2027-di-bundaran-hi-jakarta",
+          "published_at": "2026-12-31T13:50:42.000Z"
+        },
         {
           "outlet": "Detik",
           "title": "Rano Karno Ungkap Rencana Prabowo Hadiri Perayaan Tahun Baru di HI",
@@ -66,12 +72,6 @@
           "title": "Politik kemarin, ratas pimpinan TNI-Polri hingga Megawati kecam AS",
           "url": "https://www.antaranews.com/berita/5942261/politik-kemarin-ratas-pimpinan-tni-polri-hingga-megawati-kecam-as",
           "published_at": "2026-12-30T01:17:53.000Z"
-        },
-        {
-          "outlet": "Antara News",
-          "title": "Di Istana Merdeka, Prabowo kumpulkan pimpinan TNI dan Polri",
-          "url": "https://www.antaranews.com/berita/5942030/di-istana-merdeka-prabowo-kumpulkan-pimpinan-tni-dan-polri",
-          "published_at": "2026-12-29T16:52:49.000Z"
         }
       ]
     },
